@@ -38,3 +38,5 @@ Lua, for buttons:
     `CoreServices.getInstance():getConfig():setNumericValue("Polycode", "uiButtonFontSize", 30)`
 
 In most cases it is probably best practice to use the .xml configuration file for these; see eg. `UIThemes/dark/theme.xml`. You can load those with `CoreServices.getInstance():getConfig():loadConfig("Polycode", "path/to/Assets/UIThemes/dark/theme.xml")`.
+
+Also, there are references to image files in theme.xml. You can set the base path for those this way: CoreServices.getInstance():getResourceManager():addArchive("path/to/Assets");
