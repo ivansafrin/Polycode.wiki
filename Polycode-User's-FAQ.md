@@ -11,6 +11,9 @@ Lua (Note: You need to make sure you have a font loaded for this to work; the ID
     label:setPosition(-50, -50, 0)
     scene:addChild(label)
 
+### I get a segfault in Lua.
+One likely cause is that you add something to the scene or some other entity, but don't store a reference to it in a persistent location. The asiest way to get started is to just store entities in global variables, or make a global table for them.
+
 ### How to get click events on buttons?
 You have to set `processInputEvents = true` for each entity from the root to the top.
 
