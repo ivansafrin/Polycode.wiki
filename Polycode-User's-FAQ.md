@@ -16,7 +16,7 @@ You have to set `processInputEvents = true` for each entity from the root to the
 
 Lua: Start with `scene.rootEntity.processInputEvents = true`, then do something like:
 
-    local button = UIButton("Button", 100, 50)
+    button = UIButton("Button", 100, 50)
     button:setPosition(100, -100)
     scene:addEntity(button)
     class "Thing" (EventHandler)
