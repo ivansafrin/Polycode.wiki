@@ -3,7 +3,7 @@
 Basically by making a custom version of the Polycode Player.
 
 ### How to get just something show up on the screen?
-Lua (Note: You need to make sure you havev a font loaded for this to work; the IDE/Player will load one automatically):
+Lua (Note: You need to make sure you have a font loaded for this to work; the IDE/Player will load one automatically):
 
     scene = Scene(Scene.SCENE_2D)
     scene:getActiveCamera():setOrthoSize(640, 480)
