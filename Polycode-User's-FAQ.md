@@ -1,6 +1,6 @@
 ### How to combine C++ and Lua?
 
-Basically by making a custom version of the Polycode Player.
+Basically by making a custom version of the Polycode Player or if you want to write the main application in Lua write a Polycode module and use it from Lua.
 
 ### How to get just something show up on the screen?
 Lua (Note: You need to make sure you have a font loaded for this to work; the IDE/Player will load one automatically):
